@@ -7,12 +7,12 @@
     <style type="text/tailwindcss">
       :root {
         --background: #ffeeff;
-        -color-foreground: #113311;
+        --foreground: #113311;
       }
 
       .dark {
         --background: #113311;
-        -color-foreground: #ffeeff;
+        --foreground: #ffeeff;
       }
 
       @theme {
@@ -25,10 +25,16 @@
     <header class="flex justify-between border-b p-10">
       <h1 class="text-[30px] font-[700] underline">Hello world!</h1>
       <button
+        onclick="cambiarTema()"
         class="bg-orange-300 rounded-3xl px-4 cursor-pointer hover:bg-orange-500"
       >
         Cambiar modo
       </button>
     </header>
   </body>
+  <script>
+    function cambiarTema() {
+      document.documentElement.classList.toggle("dark");
+    }
+  </script>
 </html>
